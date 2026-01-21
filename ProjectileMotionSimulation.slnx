@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ProjectileMotionSimulation/ProjectileMotionSimulation.vcxproj" />
+  <Project Path="Python_plot/Python_plot.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52">
+    <Platform Project="AnyCPU" />
+    <Build Project="false" />
+  </Project>
+</Solution>
