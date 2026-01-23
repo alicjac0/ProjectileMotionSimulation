@@ -4,8 +4,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ProjectileMotionSimulation/ProjectileMotionSimulation.vcxproj" />
-  <Project Path="Python_plot/Python_plot.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52">
+  <Project Path="ProjectileMotionSimulation/ProjectileMotionSimulation.vcxproj" Id="7ad8081c-609f-417b-94ec-04ee72b054b4" />
+  <Project Path="Python_plot/Python_plot.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="207a35bd-d9bf-427e-9a53-81d2a4a301ac">
     <Platform Project="AnyCPU" />
     <Build Project="false" />
   </Project>
