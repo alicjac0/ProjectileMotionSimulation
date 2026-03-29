@@ -27,7 +27,7 @@ The simulation generates a CSV file containing time and position data, which is 
 
 2. Run the Python script to visualize the trajectory:
    ```bash
-   python Python_plot.py
+   python Python_plot\Python_plot.py
 
 ### Future Improvements
 - Comparison between motion with and without air resistance
